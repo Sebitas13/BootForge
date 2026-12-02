@@ -22,6 +22,6 @@
     "test": "npm run build && npm run check:html && npm run check:links && npm run check:claims"
   },
   "devDependencies": {
-    "html-validate": "^11.21.1"
+    "html-validate": "^11.23.0"
   }
 }
